@@ -4,26 +4,26 @@
 class Locksmith < Formula
   desc "Secure keychain-backed secrets manager with biometric authentication"
   homepage "https://github.com/bonjoski/locksmith"
-  version "3.4.3"
+  version "3.5.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/bonjoski/locksmith/releases/download/v3.4.3/locksmith-darwin-arm64"
-      sha256 "ae0cefa49e8702c162c95fb3900a5b68918a6fdcafd1bc7b18826386feb863d0"
+      url "https://github.com/bonjoski/locksmith/releases/download/v3.5.0/locksmith-darwin-arm64"
+      sha256 "41e35f1a35b2b40824783efd62d0f954b4f4754f387d8498b50a13a2cfa6f8fb"
 
       resource "summon-arm64" do
-        url "https://github.com/bonjoski/locksmith/releases/download/v3.4.3/summon-locksmith-darwin-arm64"
-        sha256 "097432a14940deac3810c53d2165de1732cfdeae2cc103d99acf7638a9a6f2db"
+        url "https://github.com/bonjoski/locksmith/releases/download/v3.5.0/summon-locksmith-darwin-arm64"
+        sha256 "d281f92979b895b008ec84991d83d8ca327f8d3b9c64f5f1cce77991fadb53cb"
       end
 
       resource "git-credential-arm64" do
-        url "https://github.com/bonjoski/locksmith/releases/download/v3.4.3/git-credential-locksmith-darwin-arm64"
-        sha256 "326783d50459c034370879343447c6f9ff0b9278b9d5e9578716abc3e9b01d92"
+        url "https://github.com/bonjoski/locksmith/releases/download/v3.5.0/git-credential-locksmith-darwin-arm64"
+        sha256 "4523af1caf7b14707b3246b8fba7ed565c14aa734530c17962913c6287d3cb49"
       end
 
       resource "cockpit-arm64" do
-        url "https://github.com/bonjoski/locksmith/releases/download/v3.4.3/locksmith-cockpit-darwin-arm64"
-        sha256 "de8c283a9daef9d3bc8e6717bd0406c17b93512ba380c0cf732eb0da0edcaf5a"
+        url "https://github.com/bonjoski/locksmith/releases/download/v3.5.0/locksmith-cockpit-darwin-arm64"
+        sha256 "966f5f110ce1ec662188b7cf3d79fc7756f472d818083bd2b590e195c5cd28a2"
       end
 
       def install
@@ -40,22 +40,22 @@ class Locksmith < Formula
         end
       end
     else
-      url "https://github.com/bonjoski/locksmith/releases/download/v3.4.3/locksmith-darwin-amd64"
-      sha256 "cf8a84b23cbd4e1b254a677789726e395698190d70cffc406c69c970079d0e1e"
+      url "https://github.com/bonjoski/locksmith/releases/download/v3.5.0/locksmith-darwin-amd64"
+      sha256 "ca2c86bb3d3e749da9d43411c0c6903b04c7dc11b9f6db215778383150eca477"
 
       resource "summon-amd64" do
-        url "https://github.com/bonjoski/locksmith/releases/download/v3.4.3/summon-locksmith-darwin-amd64"
-        sha256 "c66b5b0836363040d09a7e7a79b7856852379f63eff24bb519d8a7fcc7190b2f"
+        url "https://github.com/bonjoski/locksmith/releases/download/v3.5.0/summon-locksmith-darwin-amd64"
+        sha256 "01aca095a211de90575e09381c002d633100e4713316ba3e1ed52b04115fbe42"
       end
 
       resource "git-credential-amd64" do
-        url "https://github.com/bonjoski/locksmith/releases/download/v3.4.3/git-credential-locksmith-darwin-amd64"
-        sha256 "c2128e0417661c79b291cd6c0874ae7fc6645b7448d1520f99ad2bac0693616f"
+        url "https://github.com/bonjoski/locksmith/releases/download/v3.5.0/git-credential-locksmith-darwin-amd64"
+        sha256 "a7bac1ce301b6cc783dc89568500c806530d5f0ec078c2ae88694c6d384e653d"
       end
 
       resource "cockpit-amd64" do
-        url "https://github.com/bonjoski/locksmith/releases/download/v3.4.3/locksmith-cockpit-darwin-amd64"
-        sha256 "b8f0d4d7ddda2e5185ad8b0ec171c219007f22e80930628f600ac67a21392a18"
+        url "https://github.com/bonjoski/locksmith/releases/download/v3.5.0/locksmith-cockpit-darwin-amd64"
+        sha256 "12982bf841e75fe1afd0ff520aae770bc46471341ab3db71b11849286f504666"
       end
 
       def install
@@ -76,12 +76,12 @@ class Locksmith < Formula
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/bonjoski/locksmith/releases/download/v3.4.3/locksmith-linux-arm64"
-      sha256 "99272139d941291e44353078df8016096b1b9f849cd977fdadac628f914defa4"
+      url "https://github.com/bonjoski/locksmith/releases/download/v3.5.0/locksmith-linux-arm64"
+      sha256 "5ba4863a4318a94728ee837c05e0305960a82f29c9aee37f98522248245ff9a9"
 
       resource "git-credential-linux-arm64" do
-        url "https://github.com/bonjoski/locksmith/releases/download/v3.4.3/git-credential-locksmith-linux-arm64"
-        sha256 "128e38d6a3261b4f219036b4f48f75eb1cbac2fdc8948bd4037763450fcc3171"
+        url "https://github.com/bonjoski/locksmith/releases/download/v3.5.0/git-credential-locksmith-linux-arm64"
+        sha256 "d50bf6bcb11a70737a90ed778a7d6ac940cba9c532e55ed0817e53064f20c7c7"
       end
 
       def install
@@ -92,12 +92,12 @@ class Locksmith < Formula
         end
       end
     else
-      url "https://github.com/bonjoski/locksmith/releases/download/v3.4.3/locksmith-linux-amd64"
-      sha256 "ba88eddddbac40222705184245918f5a3334e1e4a366ea5287e372a7f3540ea9"
+      url "https://github.com/bonjoski/locksmith/releases/download/v3.5.0/locksmith-linux-amd64"
+      sha256 "494f224d42a795887b3733af723387546dd33e5f878023b551feba7739a55913"
 
       resource "git-credential-linux-amd64" do
-        url "https://github.com/bonjoski/locksmith/releases/download/v3.4.3/git-credential-locksmith-linux-amd64"
-        sha256 "37b23bbd67dd88ab801dab601b284375d964c5a5d13c76aadbb9037237c97b16"
+        url "https://github.com/bonjoski/locksmith/releases/download/v3.5.0/git-credential-locksmith-linux-amd64"
+        sha256 "4ec53df1ed69457ff218df3862ea282d28b19f35d7cbce74b360b9e25b9a464a"
       end
 
       def install
