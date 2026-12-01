@@ -2,7 +2,7 @@
 
 > [!IMPORTANT]
 > **This tap has migrated to [`bonjoski/tap`](https://github.com/bonjoski/homebrew-tap)**  
-> Locksmith is now distributed alongside the entire Bonjoski sovereign AI agent security fabric (Fabrial, Aegisbox, Airlock, Argus, Shield, Conjoiner, and Locksmith) in the unified tap.
+> Locksmith is now distributed alongside the entire Bonjoski sovereign AI agent security fabric (Fabrial, Aegisbox, Airlock, Argus, Conjoiner, and Locksmith) in the unified tap.
 >
 > ```bash
 > brew untap bonjoski/locksmith
