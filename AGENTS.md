@@ -50,7 +50,7 @@ When $N=8$ parallel subagents execute concurrently:
 | :--- | :--- | :--- |
 | **Spoofing** | Compromised URL serving forged binary | Exact SHA-256 hash pinning aborts install on mismatch |
 | **Tampering** | Man-in-the-middle binary tampering | All downloads enforced over TLS directly from github.com |
-| **Repudiation** | Unverified formula updates | Cryptographic GPG commit signing (`7BB5B44244E586B0`) required |
+| **Repudiation** | Unverified formula updates | Cryptographic GPG commit signing required (see `~/.gemini/GEMINI.md`) |
 | **Information Disclosure** | Exposing private build paths | Binaries compiled with `-trimpath` in upstream CI |
 | **Denial of Service** | Corrupted formula syntax | `brew audit --strict` validates formula syntax |
 | **Elevation of Privilege** | Unprivileged formula attempting SUID installation | Formula installs strictly into unprivileged Cellar prefix |
@@ -75,8 +75,6 @@ brew style Formula/
 
 ---
 
-## 7. Strict Commit & Signing Invariants
+## 7. Commit, Signing & Audit Invariants
 
-1. **Explicit Prior Approval:** NEVER execute `git commit` (even locally on a feature branch) without explicitly presenting the diff and test results to the user and asking for approval first.
-2. **Cryptographic Signing:** Every commit must be cryptographically signed with the user's key (`git commit -S` using GPG key `7BB5B44244E586B0`). Never pass `--no-gpg-sign`.
-3. **Branch Isolation:** Never merge directly into `main` without explicit user sign-off.
+Follow universal pre-commit audit, commit-approval, GPG signing, `Coppermind-Lenses:` trailer, and Tempered SemVer rules in `~/.gemini/GEMINI.md`.
